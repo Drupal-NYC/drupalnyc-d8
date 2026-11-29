@@ -110,7 +110,7 @@ services:
     volumes:
       - search:/var/solr
 
-  redis:
+  valkey:
     image: uselagoon/valkey-9
     labels:
       lagoon.type: valkey
