@@ -7,5 +7,8 @@ RUN echo "~^drupalnyc.org http://www.drupalnyc.org\$request_uri;" >> /etc/nginx/
 
 COPY --from=cli /app /app
 
+COPY location_prepend.conf /etc/nginx/conf.d/drupal/location_prepend.conf
+RUN fix-permissions /etc/nginx/conf.d/drupal/*
+
 # Define where the Drupal Root is located
 ENV WEBROOT=web
