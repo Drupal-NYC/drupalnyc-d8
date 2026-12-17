@@ -10,7 +10,7 @@ props:
     - message_list
   properties:
     message_list:
-      type: string
+      type: object
       title: Messages
       description: The list of messages to display
       example: "['This is a message', 'This is another message']"

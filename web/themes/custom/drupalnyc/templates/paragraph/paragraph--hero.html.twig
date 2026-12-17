@@ -6,7 +6,7 @@
   <div{{ attributes.addClass(classes) }}>
     {% block content %}
       {% include 'drupalnyc:hero' with {
-        media_position: media_position,
+        media_position: media_position|default('overlay'),
         media: content.extra_field_dnyc_hero_image,
         heading: content.extra_field_dnyc_hero_title ?? '',
         sub_heading: content.field_subheading
