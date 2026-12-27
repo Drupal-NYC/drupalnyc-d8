@@ -68,7 +68,7 @@ const paths = {
 };
 
 const sassOpts = {
-  includePaths: [
+  loadPaths: [
     './libraries/partials',
   ],
 };
