@@ -4,22 +4,21 @@ namespace Drupal\dnyc_extra_field\Plugin\ExtraField\Display;
 
 use Drupal\Core\Entity\ContentEntityInterface;
 use Drupal\Core\StringTranslation\TranslatableMarkup;
+use Drupal\extra_field\Attribute\ExtraFieldDisplay;
 use Drupal\extra_field\Plugin\ExtraFieldDisplayBase;
 use Drupal\node\Entity\Node;
 use Drupal\text\Plugin\Field\FieldType\TextItem;
 
 /**
  * Hero title extra_field.
- *
- * @ExtraFieldDisplay(
- *   id = "dnyc_hero_title",
- *   label = @Translation("Hero title"),
- *   description = @Translation("An extra field to display schema_image as a hero."),
- *   bundles = {
- *     "paragraph.hero"
- *   }
- * )
  */
+#[ExtraFieldDisplay(
+  id: 'dnyc_hero_title',
+  label: new TranslatableMarkup('Hero title'),
+  description: new TranslatableMarkup('An extra field to display schema_image as a hero.'),
+  bundles: ['paragraph.hero'],
+  visible: TRUE,
+)]
 class HeroHeadlineTitle extends ExtraFieldDisplayBase {
 
   /**

@@ -2,6 +2,7 @@ _core:
   default_config_hash: '-hIna-Wer82f4uUFdPEmBNA6-RerV3rxWsqgsPi4o7A'
 content_types: {  }
 edit_screen_theme: ''
+state_history_limit: 20
 skip_create_form: {  }
 mobile_presets:
   -
@@ -24,11 +25,11 @@ dialog_settings:
     dialogClass: lpb-dialog
     resizable: true
 dialog_tray_width: 400
+rollover_padding_block: 10
+rollover_padding_inline: 0
 bundles:
   node:
     news: news
     organization: organization
     event: event
     web_page: web_page
-rollover_padding_block: '10'
-rollover_padding_inline: '0'
