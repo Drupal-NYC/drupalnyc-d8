@@ -5,22 +5,22 @@ namespace Drupal\dnyc_extra_field\Plugin\ExtraField\Display;
 use Drupal\Core\Entity\ContentEntityInterface;
 use Drupal\Core\Entity\EntityViewBuilderInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
+use Drupal\Core\StringTranslation\TranslatableMarkup;
+use Drupal\extra_field\Attribute\ExtraFieldDisplay;
 use Drupal\extra_field\Plugin\ExtraFieldDisplayBase;
 use Drupal\node\Entity\Node;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Hero image extra_field.
- *
- * @ExtraFieldDisplay(
- *   id = "dnyc_hero_image",
- *   label = @Translation("Hero image"),
- *   description = @Translation("An extra field to display schema_image as a hero."),
- *   bundles = {
- *     "paragraph.hero"
- *   }
- * )
  */
+#[ExtraFieldDisplay(
+  id: 'dnyc_hero_image',
+  label: new TranslatableMarkup('Hero image'),
+  description: new TranslatableMarkup('An extra field to display schema_image as a hero.'),
+  bundles: ['paragraph.hero'],
+  visible: TRUE,
+)]
 class MainImageHero extends ExtraFieldDisplayBase implements ContainerFactoryPluginInterface {
 
   /**

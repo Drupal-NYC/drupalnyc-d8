@@ -34,9 +34,6 @@ content:
       plugin_types:
         htmx: htmx
         block: block
-        default: '0'
-        page: '0'
-        feed: '0'
     third_party_settings:
       nomarkup:
         enabled: false
