@@ -10,9 +10,9 @@ stackable: false
 no_patching: false
 storage: folder
 folder: ../config_splits/prod
-module:
-  config_readonly: 0
+module: {  }
 theme: {  }
 complete_list:
   - system.performance
-partial_list: {  }
+partial_list:
+  - update.settings
